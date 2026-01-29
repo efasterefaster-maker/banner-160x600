@@ -1,0 +1,39 @@
+<!doctype html>
+<html lang="ru">
+<head>
+  <meta charset="utf-8">
+  <meta name="ad.size" content="width=600,height=160">
+  <meta name="viewport" content="width=device-width,initial-scale=1">
+  <title>eFaster 600x160</title>
+
+  <!-- Fallback URL (если сеть не подставит clickTag) -->
+  <script>
+    window.clickTag = window.clickTag || "https://www.efaster.ru/";
+  </script>
+
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <!-- Вся область кликабельна -->
+  <div class="banner" id="banner" role="img" aria-label="eFaster — Быстрый мультипоиск электронных компонентов">
+    <div class="brand">
+      <div class="logo"><span class="e">e</span><span class="f">Faster</span></div>
+    </div>
+
+    <div class="content">
+      <div class="headline">Быстрый мультипоиск</div>
+      <div class="subline">электронных компонентов</div>
+
+      <div class="bullets">
+        <div class="bullet"><span class="dot"></span>Поиск и фильтры</div>
+        <div class="bullet"><span class="dot"></span>Бесплатный сервис</div>
+        <div class="bullet"><span class="dot"></span>Лучшие поставщики</div>
+      </div>
+
+      <div class="cta">Найдите детали за секунды <span class="arr">→</span></div>
+    </div>
+  </div>
+
+  <script src="banner.js"></script>
+</body>
+</html>
